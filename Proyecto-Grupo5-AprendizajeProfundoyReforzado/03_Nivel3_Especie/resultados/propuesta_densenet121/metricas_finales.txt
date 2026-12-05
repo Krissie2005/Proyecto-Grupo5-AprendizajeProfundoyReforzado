@@ -1,0 +1,2 @@
+modelo,accuracy,precision_macro,recall_macro,f1_macro
+Propuesta_DenseNet201_Especies,43.84,30.71,34.99,32.71

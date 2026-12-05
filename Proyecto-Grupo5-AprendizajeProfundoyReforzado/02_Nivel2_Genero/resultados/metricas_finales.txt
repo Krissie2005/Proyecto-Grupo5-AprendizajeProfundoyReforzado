@@ -1,0 +1,2 @@
+modelo,accuracy,precision_macro,recall_macro,f1_macro
+Propuesta_MobileNetV2_Especies,58.81, 51.47, 54.25, 51.64

@@ -1,0 +1,2 @@
+modelo,accuracy,precision_macro,recall_macro,f1_macro
+Replica_ResNet50_Especies,64.48,50.37,48.69,49.52
